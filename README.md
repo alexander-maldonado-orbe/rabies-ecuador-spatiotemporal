@@ -44,11 +44,11 @@ rabies-ecuador-spatiotemporal/
 ```bash
 iqtree2 -s data/processed/alignment/rabies_aligned.fasta -m TN+F+R2 -B 10000 -T AUTO
 
-###Spatial analysis (KDE and Getis-Ord Gi*)
+### Spatial analysis (KDE and Getis-Ord Gi*)
 source("scripts/04_kde_hotspots.R")
 source("scripts/05_getis_ord.R")
 
-###Citation
+### Citation
 @article{maldonado2025spatial,
   title={Spatial and phylogenetic insights into bovine rabies virus in Ecuador: Regional control implications},
   author={Maldonado, Alexander and Espinoza, Jorge and Jarrin, David and Jauregui, Diego and Navarro, Juan-Carlos and Ramírez, José Rubén and Acosta-España, Jaime D},
