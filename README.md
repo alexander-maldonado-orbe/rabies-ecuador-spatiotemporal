@@ -22,11 +22,10 @@ This repository contains the complete reproducible analysis pipeline for:
 
 ## Repository structure
 rabies-ecuador-spatiotemporal/
-├── data/ # Data files (see READMEs in subfolders)
-├── scripts/ # R and Python scripts for analysis
-├── results/ # Outputs: figures, trees, tables
-└── docs/ # Supplementary methods and parameters
-
+|-- data/ # Data files (see READMEs in subfolders)
+|-- scripts/ # R and Python scripts for analysis
+|-- results/ # Outputs: figures, trees, tables
+|-- docs/ # Supplementary methods and parameters
 
 ## Requirements
 
@@ -43,12 +42,17 @@ rabies-ecuador-spatiotemporal/
 ### Phylogenetic analysis
 ```bash
 iqtree2 -s data/processed/alignment/rabies_aligned.fasta -m TN+F+R2 -B 10000 -T AUTO
+```
 
 ### Spatial analysis (KDE and Getis-Ord Gi*)
+```r
 source("scripts/04_kde_hotspots.R")
 source("scripts/05_getis_ord.R")
+```
 
 ### Citation
+
+```bibtex
 @article{maldonado2025spatial,
   title={Spatial and phylogenetic insights into bovine rabies virus in Ecuador: Regional control implications},
   author={Maldonado, Alexander and Espinoza, Jorge and Jarrin, David and Jauregui, Diego and Navarro, Juan-Carlos and Ramírez, José Rubén and Acosta-España, Jaime D},
@@ -58,7 +62,7 @@ source("scripts/05_getis_ord.R")
   year={2025},
   doi={10.1016/j.rvsc.2025.105912}
 }
+```
 
-License
-
+### License
 This project is licensed under the MIT License - see the LICENSE file for details.
