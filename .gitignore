@@ -1,0 +1,43 @@
+# Archivos grandes y datos crudos (no subir a GitHub)
+*.fasta
+*.fa
+*.fas
+*.nex
+*.phy
+*.log
+*.trees
+*.state
+*.pdf
+*.png
+*.jpg
+*.tiff
+
+# Archivos temporales de R
+.Rproj.user
+.Rhistory
+.RData
+.Rapp.history
+.Rproj
+
+# Archivos de sistema de Mac
+.DS_Store
+Thumbs.db
+._*
+
+# Archivos de SaTScan
+*.cas
+*.geo
+*.prm
+*.dbf
+*.shx
+*.cpg
+
+# Archivos de QGIS
+*.qgs
+*.qgz
+*.gpkg
+
+# Archivos temporales del sistema
+*.swp
+*.swo
+*~
